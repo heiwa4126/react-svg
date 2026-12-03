@@ -12,7 +12,7 @@ function App() {
 	const [transform, setTransform] = useState<Transform>({
 		scale: 1,
 		translateX: 0,
-		translateY: 0,
+		translateY: 0
 	});
 
 	// Initialize the SVG to fit the window
@@ -23,7 +23,7 @@ function App() {
 				const { clientWidth, clientHeight } = svg;
 				setTransform((prev) => ({
 					...prev,
-					scale: Math.min(window.innerWidth / clientWidth, window.innerHeight / clientHeight),
+					scale: Math.min(window.innerWidth / clientWidth, window.innerHeight / clientHeight)
 				}));
 			}
 		};
@@ -38,13 +38,13 @@ function App() {
 			// Zoom in
 			setTransform((prev) => ({
 				...prev,
-				scale: Math.min(prev.scale + 0.05, 5),
+				scale: Math.min(prev.scale + 0.05, 5)
 			}));
 		} else if (e.key === "-") {
 			// Zoom out
 			setTransform((prev) => ({
 				...prev,
-				scale: Math.max(prev.scale - 0.05, 0.5),
+				scale: Math.max(prev.scale - 0.05, 0.5)
 			}));
 		}
 	};
@@ -59,7 +59,7 @@ function App() {
 			setTransform((prev) => ({
 				...prev,
 				translateX: translateX + moveEvent.clientX - startX,
-				translateY: translateY + moveEvent.clientY - startY,
+				translateY: translateY + moveEvent.clientY - startY
 			}));
 		};
 
@@ -77,7 +77,7 @@ function App() {
 		setTransform({
 			scale: 1,
 			translateX: 0,
-			translateY: 0,
+			translateY: 0
 		});
 	};
 
@@ -97,7 +97,7 @@ function App() {
 							transform: `translate(${transform.translateX}px, ${transform.translateY}px) scale(${transform.scale})`,
 							cursor: "grab",
 							width: "100%",
-							height: "auto",
+							height: "auto"
 						}}
 					>
 						<title>svg container</title>
@@ -110,7 +110,7 @@ function App() {
 								x="160"
 								y="105.5"
 								fill="#00f"
-								data-svgjs="{&quot;leading&quot;:&quot;1.5em&quot;}"
+								data-svgjs='{"leading":"1.5em"}'
 								font-family="Arial"
 								font-size="45"
 								text-anchor="middle"
@@ -123,7 +123,7 @@ function App() {
 								x="160"
 								y="136"
 								fill="#fff"
-								data-svgjs="{&quot;leading&quot;:&quot;1em&quot;}"
+								data-svgjs='{"leading":"1em"}'
 								font-family="Consolas, Menlo, monospace"
 								font-size="30"
 								text-anchor="middle"

@@ -16,7 +16,7 @@ function App() {
 						top: 0,
 						left: 0,
 						width: "100%",
-						height: "100%",
+						height: "100%"
 					}}
 					viewBox="0 0 3024 1935"
 					preserveAspectRatio="none"

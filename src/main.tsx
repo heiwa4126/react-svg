@@ -11,7 +11,7 @@ if (rootElement) {
 			<Router>
 				<App />
 			</Router>
-		</StrictMode>,
+		</StrictMode>
 	);
 } else {
 	console.error("Failed to find the root element.");

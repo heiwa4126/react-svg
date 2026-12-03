@@ -23,7 +23,7 @@ function getSvgEx1(): Svg {
 			family: "Arial",
 			size: 45,
 			anchor: "middle",
-			leading: "1.5em",
+			leading: "1.5em"
 		})
 		.fill("#00f")
 		.cx(width / 2)
@@ -35,7 +35,7 @@ function getSvgEx1(): Svg {
 			family: "Consolas, Menlo, monospace",
 			size: 30,
 			anchor: "middle",
-			leading: "1.0em",
+			leading: "1.0em"
 		})
 		.fill("#fff")
 		.cx(width / 2)
@@ -75,7 +75,7 @@ function SvgEx2() {
 				fontSize={45}
 				textAnchor="middle"
 				fill="#0000ff"
-				data-svgjs="{&quot;leading&quot;:&quot;1.5em&quot;}"
+				data-svgjs='{"leading":"1.5em"}'
 				x="160"
 				y="105.5"
 			>
@@ -88,7 +88,7 @@ function SvgEx2() {
 				fontSize="30"
 				textAnchor="middle"
 				fill="#ffffff"
-				data-svgjs="{&quot;leading&quot;:&quot;1em&quot;}"
+				data-svgjs='{"leading":"1em"}'
 				x="160"
 				y="136"
 			>

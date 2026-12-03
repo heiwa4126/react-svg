@@ -46,7 +46,7 @@ class SvgScheduleTask {
 	getDimensions = () => {
 		return {
 			width: this.duration,
-			height: this.tasksHeight,
+			height: this.tasksHeight
 		};
 	};
 
@@ -77,9 +77,8 @@ class SvgScheduleTask {
 	private drawMonthlyLines = () => {
 		return Array.from({
 			length: Math.ceil(
-				(this.renderEndDate.getTime() - this.renderStartDate.getTime()) /
-					(30 * 24 * 60 * 60 * 1000),
-			),
+				(this.renderEndDate.getTime() - this.renderStartDate.getTime()) / (30 * 24 * 60 * 60 * 1000)
+			)
 		}).map((_, index) => {
 			const monthStart = new Date(this.renderStartDate.getTime());
 			monthStart.setMonth(this.renderStartDate.getMonth() + index);
@@ -139,7 +138,7 @@ class SvgScheduleTask {
 				{this.data.scheduleGroups.map((group, rowIndex) =>
 					group.schedules.map((schedule) => (
 						<this.drawTask key={`${rowIndex}-${schedule.process}`} row={rowIndex} data={schedule} />
-					)),
+					))
 				)}
 				<g>
 					<this.drawTodayLine />
@@ -175,7 +174,7 @@ function App() {
 				},
 				(err) => {
 					console.error("Failed to copy: ", err);
-				},
+				}
 			);
 		}
 	};
@@ -227,7 +226,7 @@ function App() {
 				x: 1,
 				y: 1,
 				w: w, // 幅
-				h: h, // 高さ
+				h: h // 高さ
 			});
 
 			// PPTXファイルをダウンロード

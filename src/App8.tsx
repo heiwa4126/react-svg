@@ -13,7 +13,7 @@ const SvgTextComponent = ({ texts, gap = 40 }: { texts: string[]; gap?: number }
 	const textRefs = useRef<(SVGTextElement | null)[]>(new Array(texts.length).fill(null));
 	const [state, setState] = useState<{ yPositions: number[]; isRendered: boolean }>({
 		yPositions: new Array(texts.length).fill(0),
-		isRendered: false,
+		isRendered: false
 	});
 
 	// biome-ignore lint/correctness/useExhaustiveDependencies: <explanation>

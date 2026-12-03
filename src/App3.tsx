@@ -20,8 +20,8 @@ const data1: Data[] = [
 			topLeft: { x: 2322, y: 517 },
 			topRight: { x: 2057, y: 390 },
 			bottomRight: { x: 2228, y: 315 },
-			bottomLeft: { x: 2485, y: 429 },
-		},
+			bottomLeft: { x: 2485, y: 429 }
+		}
 	},
 	{
 		text: "7501031311309",
@@ -29,8 +29,8 @@ const data1: Data[] = [
 			topLeft: { x: 1134, y: 1080 },
 			topRight: { x: 801, y: 1323 },
 			bottomRight: { x: 444, y: 1107 },
-			bottomLeft: { x: 795, y: 894 },
-		},
+			bottomLeft: { x: 795, y: 894 }
+		}
 	},
 	{
 		text: "4006381333931",
@@ -38,9 +38,9 @@ const data1: Data[] = [
 			topLeft: { x: 2127, y: 1296 },
 			topRight: { x: 2034, y: 1632 },
 			bottomRight: { x: 1518, y: 1461 },
-			bottomLeft: { x: 1674, y: 1155 },
-		},
-	},
+			bottomLeft: { x: 1674, y: 1155 }
+		}
+	}
 ];
 
 function SvgQr({ item }: { item: Data }) {
@@ -77,7 +77,7 @@ function SvgQRs({ width, height, data }: { width: number; height: number; data: 
 				top: 0,
 				left: 0,
 				width: "100%",
-				height: "100%",
+				height: "100%"
 			}}
 			viewBox={`0 0 ${width} ${height}`}
 			preserveAspectRatio="none"
